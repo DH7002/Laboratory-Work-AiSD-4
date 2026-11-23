@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.venv/
+dataset/
+images/
+labels/
+*.pt
+runs/
+.vscode/
+
+*.cache
+dataset_subset_*/
