@@ -232,3 +232,14 @@ runs/
 
 *.cache
 dataset_subset_*/
+
+.venv/
+dataset/
+images/
+labels/
+*.pt
+runs/
+.vscode/
+
+*.cache
+dataset_subset_*/
